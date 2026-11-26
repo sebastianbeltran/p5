@@ -111,6 +111,10 @@ function setup() {
   fftMusica.setInput(musica);
 }
 
+function mousePressed(){
+  userStartAudio();
+}
+
 function draw() {
   // la voz arranca a los 4 segundos
   if (millis() > 4000 && empezo == false) {
