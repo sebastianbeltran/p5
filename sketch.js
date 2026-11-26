@@ -67,37 +67,37 @@ let tomate;
 let lechuga;
 
 function preload() {
-  voz = loadSound("/assets/sound/historia_completa.mp3");
-  musica = loadSound("/assets/sound/musica.mp3");
+  voz = loadSound("assets/sound/historia_completa.mp3");
+  musica = loadSound("assets/sound/musica.mp3");
 
-  salaPared = loadImage("/assets/Backgrounds/sala_1_pared.png");
-  salaSofa = loadImage("/assets/Backgrounds/sala_3_lampara_sofa.png");
-  espejoVidrio = loadImage("/assets/Backgrounds/espejo_2_vidrio.png");
-  espejoMarco = loadImage("/assets/Backgrounds/espejo_3_marco.png");
-  calleEdificios = loadImage("/assets/Backgrounds/calle_2_edificios.png");
-  calleAnden = loadImage("/assets/Backgrounds/calle_3_anden_calle.png");
+  salaPared = loadImage("assets/Backgrounds/sala_1_pared.png");
+  salaSofa = loadImage("assets/Backgrounds/sala_3_lampara_sofa.png");
+  espejoVidrio = loadImage("assets/Backgrounds/espejo_2_vidrio.png");
+  espejoMarco = loadImage("assets/Backgrounds/espejo_3_marco.png");
+  calleEdificios = loadImage("assets/Backgrounds/calle_2_edificios.png");
+  calleAnden = loadImage("assets/Backgrounds/calle_3_anden_calle.png");
 
-  narrador = loadImage("/assets/characters/narrador.png");
-  amigoMani = loadImage("/assets/characters/amigo_mani.png");
-  amigoHuevo = loadImage("/assets/characters/amigo_huevo.png");
-  paula = loadImage("/assets/characters/paula.png");
-  novio = loadImage("/assets/characters/novio.png");
-  novioBebe = loadImage("/assets/characters/novio_bebe.png");
-  pelada = loadImage("/assets/characters/pelada.png");
-  esteHuevon = loadImage("/assets/characters/este_huevon.png");
-  amigoPan = loadImage("/assets/characters/amigo_pan.png");
+  narrador = loadImage("assets/characters/narrador.png");
+  amigoMani = loadImage("assets/characters/amigo_mani.png");
+  amigoHuevo = loadImage("assets/characters/amigo_huevo.png");
+  paula = loadImage("assets/characters/paula.png");
+  novio = loadImage("assets/characters/novio.png");
+  novioBebe = loadImage("assets/characters/novio_bebe.png");
+  pelada = loadImage("assets/characters/pelada.png");
+  esteHuevon = loadImage("assets/characters/este_huevon.png");
+  amigoPan = loadImage("assets/characters/amigo_pan.png");
 
-  puf = loadImage("/assets/props/puf.png");
-  casco = loadImage("/assets/props/casco.png");
-  moto = loadImage("/assets/props/moto.png");
-  nube = loadImage("/assets/props/nube.png");
-  celular = loadImage("/assets/props/celular_gigante.png");
+  puf = loadImage("assets/props/puf.png");
+  casco = loadImage("assets/props/casco.png");
+  moto = loadImage("assets/props/moto.png");
+  nube = loadImage("assets/props/nube.png");
+  celular = loadImage("assets/props/celular_gigante.png");
 
-  panAbajo = loadImage("/assets/hamburguesa/1_pan_abajo.png");
-  carne = loadImage("/assets/hamburguesa/2_carne.png");
-  queso = loadImage("/assets/hamburguesa/3_queso.png");
-  tomate = loadImage("/assets/hamburguesa/4_tomate.png");
-  lechuga = loadImage("/assets/hamburguesa/5_lechuga.png");
+  panAbajo = loadImage("assets/hamburguesa/1_pan_abajo.png");
+  carne = loadImage("assets/hamburguesa/2_carne.png");
+  queso = loadImage("assets/hamburguesa/3_queso.png");
+  tomate = loadImage("assets/hamburguesa/4_tomate.png");
+  lechuga = loadImage("assets/hamburguesa/5_lechuga.png");
 }
 
 function setup() {
